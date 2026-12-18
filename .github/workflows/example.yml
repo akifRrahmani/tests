@@ -6,7 +6,6 @@ on:
       - master
 
 jobs:
-  greet: 
   sample:
     runs-on: ubuntu-latest
 
