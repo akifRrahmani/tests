@@ -12,7 +12,8 @@ jobs:
 
     steps:
       - name: action-checkout
-        uses: action/checkout@v4
+        uses: actions/checkout@v4
+        
       - name: run this massage
         run: echo "this is for checking my workflow is working or not"
         
