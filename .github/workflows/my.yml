@@ -1,0 +1,22 @@
+name: ignore filters
+
+on: 
+  push: 
+    branches-ignore:
+      - master 
+      - main
+      - dev
+    paths-ignore:
+      - akifRrahmani/tests
+      - 'akifRahmani/**'
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: checkout-repe
+        uses: actions/checkout@v7
+
+      - name: python-command
+        run: echo "done"
