@@ -3,12 +3,7 @@ name: ignore filters
 on: 
   push: 
     branches-ignore:
-      - master 
-      - main
-      - dev
-    paths-ignore:
-      - akifRrahmani/tests
-      - 'akifRahmani/**'
+      - master
 
 jobs:
   sample:
