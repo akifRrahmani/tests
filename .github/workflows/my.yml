@@ -2,8 +2,8 @@ name: ignore filters
 
 on: 
   push: 
-    branches-ignore:
-      - master
+    branches-ignore: 
+      - main
 
 jobs:
   sample:
