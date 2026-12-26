@@ -2,8 +2,7 @@ name: corn-job
 
 on: 
   schedule:
-    - cron: '* * * * *'
-      timezone: 'Asia/Kolkata'
+    - cron: '*/5 * * * *'
 
 jobs:
   sample:
